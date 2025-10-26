@@ -10,6 +10,8 @@
 
 ## 📖 À Propos
 
+**Mise à jour 26 octobre 2025 : rejoignez la discussion sur https://andohalo.org !**
+
 Ce repository contient le **communiqué d'annonce** d'une initiative citoyenne pour la transition démocratique à Madagascar.
 
 **Contexte:**
@@ -17,9 +19,9 @@ Suite à la mobilisation de la Génération Z et au départ de l'ancien préside
 
 **Ce communiqué:**
 ✅ Présente les grandes lignes de l'initiative
-✅ Lance le débat citoyen (16-25 octobre)
+✅ Lance le débat citoyen (16 octobre - Novembre)
 ✅ Appelle aux contributions de tous les Malagasy
-✅ **Première proposition : 25 octobre 2025**
+✅ **Première proposition : Début Novembre 2025**
 
 **Nature:**
 Initiative citoyenne collaborative et anonyme. Document évolutif basé sur vos contributions. Domaine public.
@@ -34,6 +36,8 @@ Initiative citoyenne collaborative et anonyme. Document évolutif basé sur vos 
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
 | **[communique-annonce-mpandrafitra-000.pdf](https://github.com/mpandrafitra/fihavaozana-sy-fandrosoana/blob/main/communique-annonce-mpandrafitra-000.pdf "communique-annonce-mpandrafitra-000.pdf")**             | Communiqué complet               |
 | **[communique-annonce-mpandrafitra-000.pdf.sig](https://github.com/mpandrafitra/fihavaozana-sy-fandrosoana/blob/main/communique-annonce-mpandrafitra-000.pdf.sig "communique-annonce-mpandrafitra-000.pdf.sig")** | Signature PGP (authentification) |
+| **[communique-annonce-mpandrafitra-001.pdf](https://github.com/mpandrafitra/fihavaozana-sy-fandrosoana/blob/main/communique-annonce-mpandrafitra-001.pdf "communique-annonce-mpandrafitra-001.pdf")**             | Communiqué #2 - andohalo.org     |
+| **[communique-annonce-mpandrafitra-001.pdf.sig](https://github.com/mpandrafitra/fihavaozana-sy-fandrosoana/blob/main/communique-annonce-mpandrafitra-001.pdf.sig "communique-annonce-mpandrafitra-001.pdf.sig")** | Signature PGP (authentification) |
 
 > ⚠️ **Important:** Tous les documents officiels sont signés numériquement avec PGP. Voir section **Vérifier l'Authenticité** ci-dessous.
 
@@ -60,7 +64,7 @@ Un communiqué vient d'être publié. L'idée : un Collège de Transition inspir
 
 "Ny mitabe tsy lanin ny mamba" - Ensemble, on est plus forts.
 
-📅 Proposition complète : 25 octobre
+📅 Proposition complète : Début Novembre 2025
 
 📖 Lis le communiqué
 🔄 PARTAGE dans tes réseaux
@@ -88,7 +92,7 @@ Initiative citoyenne pour la transition à Madagascar 📄
 
 ✨ 153 délégués (20% Gen Z, 3 zones)
 ✨ 6-12 mois max
-✨ Proposition complète : 25 octobre
+✨ Proposition complète : Début Novembre 2025
 
 📖 Lis le communiqué
 🔄 PARTAGE en story
@@ -225,7 +229,7 @@ Vous êtes juriste, économiste, ingénieur, acteur politique?
 
 Les propositions d'amélioration les plus pertinentes et partagées seront intégrées dans les versions suivantes:
 
-📌 **DRAFT 1.0** (16 octobre) → **DRAFT 2.0** → **DRAFT 3.0** → **Version Finale** (25 octobre)
+📌 **DRAFT 1.0** (16 octobre) → **DRAFT 2.0** → **DRAFT 3.0** → **Version Finale** (Début Novembre 2025)
 
 Transparence totale: toutes les versions et l'historique des modifications seront accessibles publiquement.
 
@@ -264,8 +268,8 @@ Transparence totale: toutes les versions et l'historique des modifications seron
 | Date | Événement |
 |------|-----------|
 | **16 octobre 2025** | Publication DRAFT 1.0 (ce document) |
-| **16-25 octobre** | Consultations publiques, feedback, itérations |
-| **25 octobre 2025** | Publication document framework complet |
+| **16 octobre - début novembre 2025** | Consultations publiques, feedback, itérations |
+| **Début Novembre 2025** | Publication document framework complet |
 | **Continu** | Débat citoyen, amélioration collaborative |
 
 ---
